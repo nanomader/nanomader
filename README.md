@@ -1,6 +1,6 @@
 <img src="banner.svg" width="100%" alt="Dusk over a dark ridge with a small bright sun. Tools for work that continues while you are away.">
 
-I build these for one problem: letting a coding agent work unattended, and then checking what it did. They are free, open source, and run on your own machine with the Codex or Claude Code CLI.
+I build free, open source tools that run on your own machine. Use them to run coding agents overnight, review changes, or explore code with your team.
 
 **Where to start**
 
@@ -11,6 +11,14 @@ I build these for one problem: letting a coding agent work unattended, and then 
 
 ```sh
 brew install nanomader/tap/night-shift-coordinator
+```
+
+**Explore code together**
+
+With [repo-huddle](https://github.com/nanomader/repo-huddle), your team can ask an AI agent about the code in a shared chat. Everyone sees the answer as it arrives, with links to the exact files and lines.
+
+```sh
+brew install nanomader/tap/repo-huddle
 ```
 
 Found a bug or have a question? Open an issue in that project's repository. For short notes on coding agents and new models, I am [@nanomader](https://x.com/nanomader) on X.
