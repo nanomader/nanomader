@@ -1,6 +1,12 @@
+# nanomader · Tools for coding agents
+
 <img src="banner.svg" width="100%" alt="Dusk over a dark ridge with a small bright sun. Tools for work that continues while you are away.">
 
 I build free, open source tools that run on your own machine. Use them to run coding agents overnight, review changes, or explore code with your team.
+
+**After work**
+
+With [Tiny Detours](https://github.com/nanomader/tiny-detours), Claude Code, Codex or another agent can find you a handful of links each evening, including things you would never think to search for.
 
 **Where to start**
 
