@@ -11,5 +11,7 @@ I build free, open source tools that run on your machine. [X](https://x.com/nano
 | **Run tasks overnight** | [Night Shift Field Guide](https://nanomader.github.io/night-shift-field-guide/) shows how to prepare the work. [Night Shift Coordinator](https://github.com/nanomader/night-shift-coordinator) runs it and shows which tasks need you. |
 | **Plan and review changes** | [Codex Workflow Skills](https://github.com/nanomader/codex-workflow-skills) follow a change from its first plan to its pull request. |
 | **Find bugs daily** | [repo-sweep](https://github.com/nanomader/repo-sweep) reports bugs with evidence and never edits your code. |
+| **Install AI skills with care** | [Read before install](https://github.com/nanomader/read-before-install) makes your agent read a new skill before it installs it. |
 | **Read code together** | [repo-huddle](https://github.com/nanomader/repo-huddle) lets your team ask an agent about your code in one shared chat. |
+| **Compare search engines** | [Search Stack](https://github.com/nanomader/search-stack) shows live results side by side in a Mac app. |
 | **Take a break after work** | [Tiny Detours](https://github.com/nanomader/tiny-detours) finds surprising links each evening. |
