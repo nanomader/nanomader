@@ -2,8 +2,6 @@
 
 <img src="banner.svg" width="100%" alt="Dusk over a dark ridge with a small bright sun. Tools for work that continues while you are away.">
 
-<a href="https://github.com/nanomader/tokenquilt"><img src="tokenquilt.svg" width="100%" alt="My daily ChatGPT token activity and streaks, drawn by TokenQuilt"></a>
-
 I build free, open source tools that run on your machine. [X](https://x.com/nanomader) · [ChatGPT](https://chatgpt.com/u/nanomader) · [TokenQuilt](https://github.com/nanomader/tokenquilt)
 
 | When you want to | Use |
@@ -15,3 +13,5 @@ I build free, open source tools that run on your machine. [X](https://x.com/nano
 | **Read code together** | [repo-huddle](https://github.com/nanomader/repo-huddle) lets your team ask an agent about your code in one shared chat. |
 | **Compare search engines** | [Search Stack](https://github.com/nanomader/search-stack) shows live results side by side in a Mac app. |
 | **Take a break after work** | [Tiny Detours](https://github.com/nanomader/tiny-detours) finds surprising links each evening. |
+
+<a href="https://github.com/nanomader/tokenquilt"><img src="tokenquilt.svg" width="100%" alt="My daily ChatGPT token activity and streaks, drawn by TokenQuilt"></a>
