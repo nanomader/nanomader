@@ -1,8 +1,13 @@
-# nanomader · Tools for coding agents
-
 <img src="banner.svg" width="100%" alt="Dusk over a dark ridge with a small bright sun. Tools for work that continues while you are away.">
 
-I build free, open source tools that run on your machine. [X](https://x.com/nanomader) · [ChatGPT](https://chatgpt.com/u/nanomader) · [TokenQuilt](https://github.com/nanomader/tokenquilt)
+I build free, open source tools that run on your machine. 20 releases across 7 tools in 2026. [X](https://x.com/nanomader) · [ChatGPT](https://chatgpt.com/u/nanomader) · [TokenQuilt](https://github.com/nanomader/tokenquilt)
+
+<p>
+  <a href="https://github.com/nanomader/repo-huddle"><img src="repo-huddle.png" width="49%" alt="repo-huddle: a shared chat beside the code it cites"></a>
+  <a href="https://nanomader.github.io/night-shift-field-guide/"><img src="night-shift-field-guide.png" width="49%" alt="Front page of the Night Shift Field Guide"></a>
+</p>
+
+<sub>Left: <a href="https://github.com/nanomader/repo-huddle">repo-huddle</a>, a shared chat beside the code it cites. Right: the <a href="https://nanomader.github.io/night-shift-field-guide/">Night Shift Field Guide</a>.</sub>
 
 | When you want to | Use |
 | --- | --- |
