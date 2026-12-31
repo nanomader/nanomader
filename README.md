@@ -1,6 +1,16 @@
+# [TaskWheel](https://github.com/nanomader/taskwheel) lets you hand off a batch of tickets
+
+<a href="https://github.com/nanomader/taskwheel"><img src="https://raw.githubusercontent.com/nanomader/taskwheel/main/banner.png" width="100%" alt="Three tickets follow separate paths through a brass wheel to one checked result."></a>
+
+If a date filter and a CSV export both need to know which time zone defines a day, I want to answer once. When I come back, I want to review each change separately and see that they work together.
+
+I built **TaskWheel** around that idea. It brings [Night Shift](https://nanomader.github.io/night-shift-field-guide/) to two coding agent skills. One prepares and implements the batch. The other checks the result independently against the original tickets.
+
+[Get the skills](https://github.com/nanomader/taskwheel#get-the-two-skills) · [What we learned from 107 batches](https://github.com/nanomader/taskwheel#how-taskwheel-evolved)
+
 <img src="banner.svg" width="100%" alt="Dusk over a dark ridge with a small bright sun. Tools for work that continues while you are away.">
 
-I build free, open source tools that run on your machine. 20 releases across 7 tools in 2026. [X](https://x.com/nanomader) · [ChatGPT](https://chatgpt.com/u/nanomader) · [TokenQuilt](https://github.com/nanomader/tokenquilt)
+I build free, open source tools that run on your machine. 23 releases across 8 tools in 2026. [X](https://x.com/nanomader) · [ChatGPT](https://chatgpt.com/u/nanomader) · [TokenQuilt](https://github.com/nanomader/tokenquilt)
 
 <p>
   <a href="https://github.com/nanomader/repo-huddle"><img src="repo-huddle.png" width="49%" alt="repo-huddle: a shared chat beside the code it cites"></a>
@@ -11,6 +21,7 @@ I build free, open source tools that run on your machine. 20 releases across 7 t
 
 | When you want to | Use |
 | --- | --- |
+| **Delegate a batch of tickets** | [TaskWheel](https://github.com/nanomader/taskwheel) gathers shared decisions in one briefing and tests the changes together. |
 | **Run tasks overnight** | [Night Shift Field Guide](https://nanomader.github.io/night-shift-field-guide/) shows how to prepare the work. [Night Shift Coordinator](https://github.com/nanomader/night-shift-coordinator) runs it and shows which tasks need you. |
 | **Plan and review changes** | [Codex Workflow Skills](https://github.com/nanomader/codex-workflow-skills) follow a change from its first plan to its pull request. |
 | **Find bugs daily** | [repo-sweep](https://github.com/nanomader/repo-sweep) reports bugs with evidence and never edits your code. |
