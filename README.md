@@ -1,23 +1,31 @@
-# [TaskWheel](https://github.com/nanomader/taskwheel) lets you hand off a batch of tickets
-
-<a href="https://github.com/nanomader/taskwheel"><img src="https://raw.githubusercontent.com/nanomader/taskwheel/main/banner.png" width="100%" alt="Three tickets follow separate paths through a brass wheel to one checked result."></a>
-
-If a date filter and a CSV export both need to know which time zone defines a day, I want to answer once. When I come back, I want to review each change separately and see that they work together.
-
-I built **TaskWheel** around that idea. It brings [Night Shift](https://nanomader.github.io/night-shift-field-guide/) to two coding agent skills. One prepares and implements the batch. The other checks the result independently against the original tickets.
-
-[Get the skills](https://github.com/nanomader/taskwheel#get-the-two-skills) · [What we learned from 107 batches](https://github.com/nanomader/taskwheel#how-taskwheel-evolved)
+# Nanomader · Open source tools for coding agents
 
 <img src="banner.svg" width="100%" alt="Dusk over a dark ridge with a small bright sun. Tools for work that continues while you are away.">
 
-I build free, open source tools that run on your machine. 23 releases across 8 tools in 2026. [X](https://x.com/nanomader) · [ChatGPT](https://chatgpt.com/u/nanomader) · [TokenQuilt](https://github.com/nanomader/tokenquilt)
+I’m Jacek. I build tools that run on your machine. I want to be able to step away from a coding agent and come back knowing what changed, what passed and what still needs my attention.
+
+In 2026 I published 23 releases across 8 tools. [X](https://x.com/nanomader) · [ChatGPT](https://chatgpt.com/u/nanomader) · [TokenQuilt](https://github.com/nanomader/tokenquilt)
+
+## [TaskWheel](https://github.com/nanomader/taskwheel) · Hand off a batch of tickets
+
+<a href="https://github.com/nanomader/taskwheel"><img src="https://raw.githubusercontent.com/nanomader/taskwheel/main/banner.png" width="100%" alt="Three tickets follow separate paths through a brass wheel to one checked result."></a>
+
+The idea behind [Night Shift](https://nanomader.github.io/night-shift-field-guide/) is to prepare work while you’re still there to answer questions. I built **TaskWheel** to do that across several tickets at once.
+
+Give the first skill your tickets. It investigates them together and brings you any decisions it needs in one briefing. You get a separate change to review for each ticket and evidence that the changes work together. Give the second skill the original tickets and your answers for an independent review.
+
+[Get the skills](https://github.com/nanomader/taskwheel#get-the-two-skills) · [What we learned from 107 batches](https://github.com/nanomader/taskwheel#how-taskwheel-evolved)
+
+## Prepare the work and review the code
 
 <p>
-  <a href="https://github.com/nanomader/repo-huddle"><img src="repo-huddle.png" width="49%" alt="repo-huddle: a shared chat beside the code it cites"></a>
   <a href="https://nanomader.github.io/night-shift-field-guide/"><img src="night-shift-field-guide.png" width="49%" alt="Front page of the Night Shift Field Guide"></a>
+  <a href="https://github.com/nanomader/repo-huddle"><img src="repo-huddle.png" width="49%" alt="repo-huddle: a shared chat beside the code it cites"></a>
 </p>
 
-<sub>Left: <a href="https://github.com/nanomader/repo-huddle">repo-huddle</a>, a shared chat beside the code it cites. Right: the <a href="https://nanomader.github.io/night-shift-field-guide/">Night Shift Field Guide</a>.</sub>
+<sub>Left: <a href="https://nanomader.github.io/night-shift-field-guide/">Night Shift Field Guide</a> explains how to prepare work before you step away. Right: <a href="https://github.com/nanomader/repo-huddle">repo-huddle</a> puts a team discussion beside the code it cites.</sub>
+
+## Find a tool
 
 | When you want to | Use |
 | --- | --- |
