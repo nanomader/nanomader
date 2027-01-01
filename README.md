@@ -1,20 +1,14 @@
-# Nanomader · Tools for coding agents
-
 <img src="banner.svg" width="100%" alt="Dusk over a dark ridge with a small bright sun. Tools for work that continues while you are away.">
-
-I’m Jacek, a fintech engineer. I wrote my last line of code by hand in November 2024.
-
-**What would convince me to ship a change I didn’t write?**
-
-After hours I build open source tools to help me answer that question. In 2026 I published 23 releases across eight tools.
 
 ## [TaskWheel](https://github.com/nanomader/taskwheel)
 
 <a href="https://github.com/nanomader/taskwheel"><img src="https://raw.githubusercontent.com/nanomader/taskwheel/main/banner.png" width="100%" alt="Three tickets follow separate paths through a brass wheel to one checked result."></a>
 
-Suppose the orders page and the CSV export both pass their tests but show different totals for yesterday. Did anyone check that they use the same time zone?
+TaskWheel represents workflow of an experienced engineer - use it with one or more technical tasks and it will do repo recon, uncover important question/decisions that are needed to satisfy acceptance criteria of the tickets and let it plan, implement, test and verify and create pull requests for each ticket so its easy to review separate changes.
 
-I built two skills for cases like this. **TaskWheel** investigates a batch of tickets, asks for shared decisions once and tests the changes together. You can review each change separately. **TaskWheel Review** helps a fresh agent check the result against your original tickets and answers.
+Idea behind TaskWheel was in my head since late 2025 and I spend whole 2026 on it.
+
+Basically **TaskWheel** investigates a batch of tickets, asks for shared decisions once and tests the changes together. You can review each change separately. **TaskWheel Review** helps a fresh agent check the result against your original tickets and answers.
 
 In early trials, even passing tests left a question open. Could I apply the individual patches and get back exactly the files the agent tested?
 
